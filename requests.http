@@ -1,0 +1,25 @@
+GET http://localhost:3000/books HTTP/1.1
+
+### END POINT para consultar por el ID del libro
+get http://127.0.0.1:3000/books/2 HTTP/1.1
+
+### END POINT para insertar datos al json
+POST http://localhost:3000/books HTTP/1.1
+Content-Type: application/json
+
+{
+    "title": "Hablan los gúrus",
+    "author": "Joseph Boyett",
+    "year": 2024
+}
+
+### Ruta PUT para actualizar un libro existente por su ID
+PUT http://localhost:3000/books/11 HTTP/1.1
+Content-Type: application/json
+
+{
+    "year": 2019
+}
+
+### Rta DELETE para eliminar un dato por su ID
+DELETE http://localhost:3000/books/11 HTTP/1.1
